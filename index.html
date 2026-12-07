@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elephic Intelligence | Software, AI Automation and Cloud Solutions</title>
-<meta name="description" content="Elephic Intelligence Private Limited delivers software development, AI automation, web and mobile apps and cloud solutions. Makers of EcomGen, CloudFace AI and TrimPixo.">
+<meta name="description" content="Elephic Intelligence Private Limited delivers software development, AI automation, web and mobile apps, cloud solutions, 360&deg; brand solutions and corporate event management. Makers of EcomGen, CloudFace AI and TrimPixo.">
 <link rel="canonical" href="https://elephictech.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Elephic Intelligence | Innovation Through Technology">
@@ -179,6 +179,23 @@ ul.tags li{font-size:13px;color:var(--accent-ink);background:var(--accent-soft);
 .card:hover .tick{background:var(--accent);transform:rotate(-12deg) scale(1.08)}
 .tick svg{width:18px;height:18px}
 
+/* clients */
+.marquee{position:relative;overflow:hidden;padding:6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content}
+.logos{list-style:none;display:flex;gap:20px;padding-right:20px}
+.logo{flex:none;width:220px;height:120px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 26px;transition:border-color .25s,box-shadow .25s,transform .25s}
+.logo.dark{background:#550c1d;border-color:#550c1d}
+.logo img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.logo.dark img{filter:none;opacity:1}
+.logo:hover{border-color:var(--accent);box-shadow:0 22px 40px -24px rgba(74,36,196,.45);transform:translateY(-4px)}
+.logo:hover img{filter:none;opacity:1}
+.marquee.run .track{animation:scroll var(--dur,40s) linear infinite}
+.marquee.run:hover .track,.marquee.run:focus-within .track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.marquee:not(.run){-webkit-mask-image:none;mask-image:none}
+.marquee:not(.run) .track{width:auto;justify-content:center;padding:0 var(--gutter)}
+.marquee:not(.run) .logos{flex-wrap:wrap;justify-content:center;padding-right:0}
+
 /* contact */
 .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
 dl.info{display:grid;grid-template-columns:100px 1fr;gap:14px 16px;font-size:16px}
@@ -231,7 +248,7 @@ footer a:hover,footer a:focus-visible{color:#fff}
   html{scroll-behavior:auto}
   .blob,.ico{animation:none}
   .js .rv{opacity:1;transform:none;transition:none}
-  .btn,.card,.prod,nav a{transition:none}
+  .btn,.card,.prod,nav a,.logo{transition:none}
 }
 
 </style>
@@ -247,6 +264,7 @@ footer a:hover,footer a:focus-visible{color:#fff}
       <a class="hide-sm" href="#products">Products</a>
       <a class="hide-sm" href="#about">About</a>
       <a class="hide-sm" href="#services">Services</a>
+      <a class="hide-sm" href="#clients">Clients</a>
       <a class="pill" href="#contact">Get in Touch</a>
     </nav>
   </div>
@@ -364,8 +382,8 @@ footer a:hover,footer a:focus-visible{color:#fff}
   <section id="services" aria-labelledby="services-h">
     <div class="wrap">
       <p class="kicker">03 &mdash; Our Services</p>
-      <h2 id="services-h">Comprehensive <em>technology solutions</em></h2>
-      <p class="sub">Designed to accelerate your digital transformation journey.</p>
+      <h2 id="services-h">Comprehensive <em>business solutions</em></h2>
+      <p class="sub">From code and cloud to campaigns and boardrooms, designed to accelerate your growth.</p>
       <div class="grid g2">
         <div class="card rv tilt">
           <span class="num">01</span>
@@ -390,6 +408,18 @@ footer a:hover,footer a:focus-visible{color:#fff}
           <h3>Cloud &amp; Digital Solutions</h3>
           <p>Modern cloud infrastructure and digital transformation services that ensure your business is agile, secure, and ready for the future of technology.</p>
           <ul class="tags"><li>Cloud Migration</li><li>DevOps Services</li><li>Infrastructure Management</li><li>Digital Strategy</li></ul>
+        </div>
+        <div class="card rv tilt">
+          <span class="num">05</span>
+          <h3>360&deg; Brand Solutions</h3>
+          <p>End-to-end brand building under one roof. From ad creatives and social media to PR, content and video, we craft stories that grow your audience and keep your brand consistent across every channel.</p>
+          <ul class="tags"><li>Ad Creatives</li><li>Social Media Management</li><li>PR &amp; Communications</li><li>Blog Creatives</li><li>Content Writing</li><li>Video &amp; Film Editing</li><li>Reels &amp; TikTok</li></ul>
+        </div>
+        <div class="card rv tilt">
+          <span class="num">06</span>
+          <h3>Corporate Events</h3>
+          <p>Seamless planning and execution for the moments that matter. We handle corporate events, meetings and board meetings end to end, with polished presentations that leave a lasting impression.</p>
+          <ul class="tags"><li>Event Planning</li><li>Corporate Meetings</li><li>Board Meetings</li><li>Presentations</li></ul>
         </div>
       </div>
     </div>
@@ -425,10 +455,29 @@ footer a:hover,footer a:focus-visible{color:#fff}
     </div>
   </section>
 
-  <section id="contact" aria-labelledby="contact-h">
+  <section id="clients" aria-labelledby="clients-h">
+    <div class="wrap">
+      <p class="kicker">05 &mdash; Our Clients</p>
+      <h2 id="clients-h">Brands we <em>work with</em></h2>
+      <p class="sub">Trusted by growing brands across fashion, energy, hospitality and marketing.</p>
+    </div>
+    <div class="marquee rv">
+      <div class="track">
+        <ul class="logos" aria-label="Client logos">
+          <li class="logo"><img src="clients/lulu-and-sky.png" alt="Lulu &amp; Sky" loading="lazy" decoding="async"></li>
+          <li class="logo"><img src="clients/madame.png" alt="Madame" loading="lazy" decoding="async"></li>
+          <li class="logo"><img src="clients/solarsquare.png" alt="SolarSquare" loading="lazy" decoding="async"></li>
+          <li class="logo"><img src="clients/blossom-stayz.png" alt="Blossom Stayz" loading="lazy" decoding="async"></li>
+          <li class="logo dark"><img src="clients/markethings.png" alt="MarkeThings" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contact-h">
     <div class="wrap contact">
       <div>
-        <p class="kicker">05 &mdash; Contact</p>
+        <p class="kicker">06 &mdash; Contact</p>
         <h2 id="contact-h">Get in <em>Touch</em></h2>
         <p class="sub">Ready to transform your business? Let's start a conversation.</p>
         <dl class="info">
@@ -456,6 +505,7 @@ footer a:hover,footer a:focus-visible{color:#fff}
         <li><a href="#products">Products</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#clients">Clients</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -483,7 +533,17 @@ footer a:hover,footer a:focus-visible{color:#fff}
   var links=[].slice.call(d.querySelectorAll('nav a[href^="#"]:not(.pill)'));
   if('IntersectionObserver' in window){
     var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
-    ['products','about','services'].forEach(function(id){var el=d.getElementById(id);if(el)so.observe(el)});
+    ['products','about','services','clients'].forEach(function(id){var el=d.getElementById(id);if(el)so.observe(el)});
+  }
+
+  var mq=d.querySelector('.marquee');
+  if(mq&&!rm){
+    var ul=mq.querySelector('.logos'),orig=[].slice.call(ul.children),guard=0;
+    function cl(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('img').forEach(function(i){i.alt=''});return c}
+    while(ul.scrollWidth<mq.clientWidth&&guard++<10){orig.forEach(function(li){ul.appendChild(cl(li))})}
+    ul.parentNode.appendChild(cl(ul));
+    mq.style.setProperty('--dur',Math.round(ul.scrollWidth/45)+'s');
+    mq.classList.add('run');
   }
 
   var tabs=[].slice.call(d.querySelectorAll('.tab')),prods=[].slice.call(d.querySelectorAll('.prod'));
