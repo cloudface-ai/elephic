@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://elephictech.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Elephic Intelligence | Innovation Through Technology">
-<meta property="og:description" content="Software development, AI automation and cloud solutions. Makers of EcomGen, CloudFace AI and TrimPixo.">
+<meta property="og:description" content="Software development, AI automation, cloud, 360&deg; brand solutions and corporate events. Makers of EcomGen, CloudFace AI and TrimPixo.">
 <meta property="og:url" content="https://elephictech.com/">
 <meta property="og:image" content="https://elephictech.com/logo.png">
 <meta name="theme-color" content="#f6f1fd">
@@ -184,6 +184,8 @@ ul.tags li{font-size:13px;color:var(--accent-ink);background:var(--accent-soft);
 .track{display:flex;width:max-content}
 .logos{list-style:none;display:flex;gap:20px;padding-right:20px}
 .logo{flex:none;width:220px;height:120px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 26px;transition:border-color .25s,box-shadow .25s,transform .25s}
+.logo a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:12px}
+.logo a:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
 .logo.dark{background:#550c1d;border-color:#550c1d}
 .logo img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
 .logo.dark img{filter:none;opacity:1}
@@ -464,11 +466,11 @@ footer a:hover,footer a:focus-visible{color:#fff}
     <div class="marquee rv">
       <div class="track">
         <ul class="logos" aria-label="Client logos">
-          <li class="logo"><img src="clients/lulu-and-sky.png" alt="Lulu &amp; Sky" loading="lazy" decoding="async"></li>
-          <li class="logo"><img src="clients/madame.png" alt="Madame" loading="lazy" decoding="async"></li>
-          <li class="logo"><img src="clients/solarsquare.png" alt="SolarSquare" loading="lazy" decoding="async"></li>
-          <li class="logo"><img src="clients/blossom-stayz.png" alt="Blossom Stayz" loading="lazy" decoding="async"></li>
-          <li class="logo dark"><img src="clients/markethings.png" alt="MarkeThings" loading="lazy" decoding="async"></li>
+          <li class="logo"><a href="https://www.luluandsky.com/" target="_blank" rel="noopener"><img src="clients/lulu-and-sky.png" alt="Lulu &amp; Sky (opens in a new tab)" loading="lazy" decoding="async"></a></li>
+          <li class="logo"><a href="https://madameonline.com/" target="_blank" rel="noopener"><img src="clients/madame.png" alt="Madame (opens in a new tab)" loading="lazy" decoding="async"></a></li>
+          <li class="logo"><a href="https://www.solarsquare.in/" target="_blank" rel="noopener"><img src="clients/solarsquare.png" alt="SolarSquare (opens in a new tab)" loading="lazy" decoding="async"></a></li>
+          <li class="logo"><a href="https://www.blossomstayz.com/" target="_blank" rel="noopener"><img src="clients/blossom-stayz.png" alt="Blossom Stayz (opens in a new tab)" loading="lazy" decoding="async"></a></li>
+          <li class="logo dark"><a href="https://www.instagram.com/_markethings._/" target="_blank" rel="noopener"><img src="clients/markethings.png" alt="MarkeThings on Instagram (opens in a new tab)" loading="lazy" decoding="async"></a></li>
         </ul>
       </div>
     </div>
@@ -539,10 +541,10 @@ footer a:hover,footer a:focus-visible{color:#fff}
   var mq=d.querySelector('.marquee');
   if(mq&&!rm){
     var ul=mq.querySelector('.logos'),orig=[].slice.call(ul.children),guard=0;
-    function cl(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('img').forEach(function(i){i.alt=''});return c}
+    function cl(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('img').forEach(function(i){i.alt=''});c.querySelectorAll('a').forEach(function(a){a.tabIndex=-1});return c}
     while(ul.scrollWidth<mq.clientWidth&&guard++<10){orig.forEach(function(li){ul.appendChild(cl(li))})}
     ul.parentNode.appendChild(cl(ul));
-    mq.style.setProperty('--dur',Math.round(ul.scrollWidth/5)+'s');
+    mq.style.setProperty('--dur',Math.round(ul.scrollWidth/45)+'s');
     mq.classList.add('run');
   }
 
