@@ -542,7 +542,7 @@ footer a:hover,footer a:focus-visible{color:#fff}
     function cl(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('img').forEach(function(i){i.alt=''});return c}
     while(ul.scrollWidth<mq.clientWidth&&guard++<10){orig.forEach(function(li){ul.appendChild(cl(li))})}
     ul.parentNode.appendChild(cl(ul));
-    mq.style.setProperty('--dur',Math.round(ul.scrollWidth/45)+'s');
+    mq.style.setProperty('--dur',Math.round(ul.scrollWidth/5)+'s');
     mq.classList.add('run');
   }
 
